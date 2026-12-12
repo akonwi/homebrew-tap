@@ -1,6 +1,6 @@
 cask "kit-app" do
-  version "0.29.0"
-  sha256 "7e10f17c9d583b0fe9d799d858099246a82d2e0415a7c894075fb2208c9030bd"
+  version "0.30.0"
+  sha256 "38f323a6a1a81a8c3b1d489cfe9189d90eaa8ad792630cc97e3d6ae04035497f"
 
   url "https://github.com/akonwi/kit/releases/download/macos-v#{version}/kit_macos-v#{version}_darwin_arm64.zip"
   name "Kit"
