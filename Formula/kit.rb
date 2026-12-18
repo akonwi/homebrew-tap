@@ -7,19 +7,19 @@ class Kit < Formula
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/akonwi/kit/releases/download/v0.75.0/kit_v0.75.0_darwin_arm64.tar.gz"
-      sha256 "e28d9063d0573e329f3fb8785449588e2cee7cd93f2b8542999c372627052659"
+      url "https://github.com/akonwi/kit/releases/download/v0.76.0/kit_v0.76.0_darwin_arm64.tar.gz"
+      sha256 "a600ead69e3e137117b6268415770438f0d8406218cae96c2326aa7c6e16f19b"
     else
-      url "https://github.com/akonwi/kit/releases/download/v0.75.0/kit_v0.75.0_darwin_amd64.tar.gz"
-      sha256 "0ce84e24954c0bc7ce93d4cd6e4dfb74717b472491ac0e95b1be44508f2ead0f"
+      url "https://github.com/akonwi/kit/releases/download/v0.76.0/kit_v0.76.0_darwin_amd64.tar.gz"
+      sha256 "b643c5c9c34d02f72a4a3b56584d8d93960b38d8b1dea2b9647cc6abdf6affd9"
     end
   elsif OS.linux?
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/akonwi/kit/releases/download/v0.75.0/kit_v0.75.0_linux_arm64.tar.gz"
-      sha256 "fe3b5e6757fc31e5b68717daf623a1ad2ca58a1209ff9b90f18e42b91f8f9546"
+      url "https://github.com/akonwi/kit/releases/download/v0.76.0/kit_v0.76.0_linux_arm64.tar.gz"
+      sha256 "7c7bfdd144bb8fdbd4cfa37f597b9ce4eae370172ed34d286be6dab032baf081"
     else
-      url "https://github.com/akonwi/kit/releases/download/v0.75.0/kit_v0.75.0_linux_amd64.tar.gz"
-      sha256 "4347c9a2a12e268674c49aceb54cec365b0a8a208ff6d3e6e7271faec15e6d7a"
+      url "https://github.com/akonwi/kit/releases/download/v0.76.0/kit_v0.76.0_linux_amd64.tar.gz"
+      sha256 "6e564f4f0673a783e933ead6972374ef699317593fd785d4d78a45b2ba90e06b"
     end
   end
 
@@ -39,7 +39,7 @@ class Kit < Formula
   end
 
   test do
-    assert_match "kit 0.75.0 (", shell_output("#{bin}/kit version")
+    assert_match "kit 0.76.0 (", shell_output("#{bin}/kit version")
     assert_match "Manage the local Kit server", shell_output("#{bin}/kit server --help")
   end
 end
