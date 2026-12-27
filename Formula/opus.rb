@@ -2,7 +2,7 @@ class Opus < Formula
   desc "Modal terminal text editor"
   homepage "https://github.com/akonwi/opus"
   url "https://github.com/akonwi/opus/archive/refs/tags/v0.0.1.tar.gz"
-  sha256 "e2aed9ccbbc64f464f8975547fd7b1a1ad8cd4092575207ff3b4aa6026b9eed0"
+  sha256 "f819d1135a18ae47008079a9be3102466b73e82cc53c0d19bf3c29b0b20a9e16"
   license "MIT"
 
   depends_on "go" => :build
