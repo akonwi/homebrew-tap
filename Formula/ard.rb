@@ -1,24 +1,24 @@
 class Ard < Formula
   desc "Programming language and compiler"
   homepage "https://github.com/akonwi/ard"
-  version "0.51.0"
+  version "0.52.0"
   license "MIT"
 
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/akonwi/ard/releases/download/v0.51.0/ard_v0.51.0_darwin_arm64.tar.gz"
-      sha256 "ea0e92f50c561e944bf4e3ea6f3aa6424a52e038f04c40117c46cf815d47d899"
+      url "https://github.com/akonwi/ard/releases/download/v0.52.0/ard_v0.52.0_darwin_arm64.tar.gz"
+      sha256 "440ca89de35e9ed84d4947ad8402504a21cfe7207847a99351e80ea94a89816e"
     else
-      url "https://github.com/akonwi/ard/releases/download/v0.51.0/ard_v0.51.0_darwin_amd64.tar.gz"
-      sha256 "f0ffb6e5d4cccfe74f60b95295913389c2a4e4502f8f736878a432ea958c4adb"
+      url "https://github.com/akonwi/ard/releases/download/v0.52.0/ard_v0.52.0_darwin_amd64.tar.gz"
+      sha256 "de3be6d733ec62329b73547db39a4af0dca0a0f87cf34615c1012f8e1ddf1a73"
     end
   elsif OS.linux?
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/akonwi/ard/releases/download/v0.51.0/ard_v0.51.0_linux_arm64.tar.gz"
-      sha256 "432947b35b27e7c7cc23200552d0081d3d139d33dfec0de4344c08f96597ebe8"
+      url "https://github.com/akonwi/ard/releases/download/v0.52.0/ard_v0.52.0_linux_arm64.tar.gz"
+      sha256 "a5b64254ab01e2cd10a7acd60ea0a435dcf2af2869f12519f319e3e15917e80a"
     else
-      url "https://github.com/akonwi/ard/releases/download/v0.51.0/ard_v0.51.0_linux_amd64.tar.gz"
-      sha256 "d63272f94366614bcf99efa733d5fd89b6b293f60414b122d0f43153cef267a2"
+      url "https://github.com/akonwi/ard/releases/download/v0.52.0/ard_v0.52.0_linux_amd64.tar.gz"
+      sha256 "500a5dc67e8b01d95e3bd26aa6860699a54e66e71a88cc1956e0eb25d6e2828c"
     end
   end
 
@@ -27,6 +27,6 @@ class Ard < Formula
   end
 
   test do
-    assert_match "v0.51.0", shell_output("#{bin}/ard version")
+    assert_match "v0.52.0", shell_output("#{bin}/ard version")
   end
 end
